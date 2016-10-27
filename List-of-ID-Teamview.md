@@ -5,6 +5,7 @@
 ### Other
  * N/A Bác: `562 673 662` - 123qwer!@#
  * Em iu: `848 278 261` - 123qwer!@#
+ * Chi Thuy: `813 530 398` - 123qwer!@#
 
 ### MLP
  * Reciptionist: `122 564 035` - 123qwer!@#
